@@ -1,0 +1,120 @@
+[debug] [2026-02-06T20:41:29.070Z] ----------------------------------------------------------------------
+[debug] [2026-02-06T20:41:29.072Z] Command:       /opt/homebrew/Cellar/node/25.2.1/bin/node /Users/juhan/.npm-cache/_npx/7750544ccf494d8b/node_modules/.bin/firebase login --no-localhost
+[debug] [2026-02-06T20:41:29.072Z] CLI Version:   15.5.1
+[debug] [2026-02-06T20:41:29.072Z] Platform:      darwin
+[debug] [2026-02-06T20:41:29.072Z] Node Version:  v25.2.1
+[debug] [2026-02-06T20:41:29.072Z] Time:          Sat Feb 07 2026 02:41:29 GMT+0600 (Bangladesh Standard Time)
+[debug] [2026-02-06T20:41:29.072Z] ----------------------------------------------------------------------
+[debug] 
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[info] 
+[info] i  Firebase optionally collects CLI and Emulator Suite usage and error reporting information to help improve our products. Data is collected in accordance with Google's privacy policy (https://policies.google.com/privacy) and is not used to identify you. 
+[debug] [2026-02-06T20:41:47.947Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-02-06T20:41:47.947Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"caec3235-7d82-450b-b0fd-a5e950b33e4b"}
+[debug] [2026-02-06T20:41:48.486Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-02-06T20:41:48.486Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"M5zwR5TVizdkPme0HPzAbYvUimFbW-G8OOrRIIraW2c"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    CAEC3
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=3MAtY8N8xbuwrRgH-Er_QxhnDJPxpQycIMn_fKLFiXk&session=caec3235-7d82-450b-b0fd-a5e950b33e4b&attest=M5zwR5TVizdkPme0HPzAbYvUimFbW-G8OOrRIIraW2c
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
+[debug] [2026-02-06T20:41:56.367Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2026-02-06T20:41:56.370Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2026-02-06T20:44:11.494Z] ----------------------------------------------------------------------
+[debug] [2026-02-06T20:44:11.496Z] Command:       /opt/homebrew/Cellar/node/25.2.1/bin/node /Users/juhan/.npm-cache/_npx/7750544ccf494d8b/node_modules/.bin/firebase login --no-localhost
+[debug] [2026-02-06T20:44:11.496Z] CLI Version:   15.5.1
+[debug] [2026-02-06T20:44:11.496Z] Platform:      darwin
+[debug] [2026-02-06T20:44:11.496Z] Node Version:  v25.2.1
+[debug] [2026-02-06T20:44:11.496Z] Time:          Sat Feb 07 2026 02:44:11 GMT+0600 (Bangladesh Standard Time)
+[debug] [2026-02-06T20:44:11.496Z] ----------------------------------------------------------------------
+[debug] 
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[info] 
+[info] i  Firebase optionally collects CLI and Emulator Suite usage and error reporting information to help improve our products. Data is collected in accordance with Google's privacy policy (https://policies.google.com/privacy) and is not used to identify you. 
+[debug] [2026-02-06T20:44:28.621Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-02-06T20:44:28.621Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"b3550fcf-bf6e-465a-898f-dec31556a115"}
+[debug] [2026-02-06T20:44:29.241Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-02-06T20:44:29.241Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"9NiqfycHW4Mnvk27F4cWMZA9_FrWT06yUMMvTMW0D8E"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    B3550
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=bAxzIypycdrNSq7PTYOPb42vpWyxoJknqRUmT0Gksz4&session=b3550fcf-bf6e-465a-898f-dec31556a115&attest=9NiqfycHW4Mnvk27F4cWMZA9_FrWT06yUMMvTMW0D8E
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
+[debug] [2026-02-06T20:44:41.018Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2026-02-06T20:44:41.018Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2026-02-06T20:48:46.369Z] ----------------------------------------------------------------------
+[debug] [2026-02-06T20:48:46.370Z] Command:       /opt/homebrew/Cellar/node/25.2.1/bin/node /Users/juhan/.npm-cache/_npx/7750544ccf494d8b/node_modules/.bin/firebase login --no-localhost
+[debug] [2026-02-06T20:48:46.370Z] CLI Version:   15.5.1
+[debug] [2026-02-06T20:48:46.370Z] Platform:      darwin
+[debug] [2026-02-06T20:48:46.370Z] Node Version:  v25.2.1
+[debug] [2026-02-06T20:48:46.370Z] Time:          Sat Feb 07 2026 02:48:46 GMT+0600 (Bangladesh Standard Time)
+[debug] [2026-02-06T20:48:46.370Z] ----------------------------------------------------------------------
+[debug] 
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[info] 
+[info] i  Firebase optionally collects CLI and Emulator Suite usage and error reporting information to help improve our products. Data is collected in accordance with Google's privacy policy (https://policies.google.com/privacy) and is not used to identify you. 
+[debug] [2026-02-06T20:49:05.611Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-02-06T20:49:05.612Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"789d5808-6601-42ef-95e6-8184d858eb37"}
+[debug] [2026-02-06T20:49:06.154Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-02-06T20:49:06.154Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"LNgGj_2vgTggAd2US_hvwzAr-bjcffOxD2TX5R8iLc8"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    789D5
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=wVMJkZgF505FY0PSdV7tMAB2H-lkBbA4HiVVv0WrBds&session=789d5808-6601-42ef-95e6-8184d858eb37&attest=LNgGj_2vgTggAd2US_hvwzAr-bjcffOxD2TX5R8iLc8
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
+[debug] [2026-02-06T20:49:12.294Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2026-02-06T20:49:12.294Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2026-02-06T20:50:04.371Z] ----------------------------------------------------------------------
+[debug] [2026-02-06T20:50:04.373Z] Command:       /opt/homebrew/Cellar/node/25.2.1/bin/node /Users/juhan/.npm-cache/_npx/7750544ccf494d8b/node_modules/.bin/firebase login --no-localhost
+[debug] [2026-02-06T20:50:04.373Z] CLI Version:   15.5.1
+[debug] [2026-02-06T20:50:04.373Z] Platform:      darwin
+[debug] [2026-02-06T20:50:04.373Z] Node Version:  v25.2.1
+[debug] [2026-02-06T20:50:04.373Z] Time:          Sat Feb 07 2026 02:50:04 GMT+0600 (Bangladesh Standard Time)
+[debug] [2026-02-06T20:50:04.373Z] ----------------------------------------------------------------------
+[debug] 
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[info] 
+[info] i  Firebase optionally collects CLI and Emulator Suite usage and error reporting information to help improve our products. Data is collected in accordance with Google's privacy policy (https://policies.google.com/privacy) and is not used to identify you. 
+[debug] [2026-02-06T20:50:21.975Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-02-06T20:50:21.975Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"5085af92-1fae-4122-bf82-c36332275974"}
+[debug] [2026-02-06T20:50:22.525Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-02-06T20:50:22.525Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"6nh4ynwnlXqTLtupOJtkbx-BzzgfkLxcZFw1cgAJHCc"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    5085A
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=FTr_oTEgnc-8Pj9U7uus-d62MWGehnkpPsIxF7lUdao&session=5085af92-1fae-4122-bf82-c36332275974&attest=6nh4ynwnlXqTLtupOJtkbx-BzzgfkLxcZFw1cgAJHCc
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
+[debug] [2026-02-06T20:50:29.461Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2026-02-06T20:50:29.463Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
